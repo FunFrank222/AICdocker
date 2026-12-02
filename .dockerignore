@@ -1,0 +1,16 @@
+.git
+.idea
+output
+参考文献
+Noise-FGVC-main
+**/__pycache__
+**/.idea
+**/checkpoints
+**/train_400
+**/train_5000
+**/test_400
+**/test_5000
+*.pdf
+*.docx
+.env
+.env.*
